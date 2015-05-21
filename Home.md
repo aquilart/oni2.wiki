@@ -1,5 +1,5 @@
-## ONI2
+Modules:
 
-blender-addon: resources extraction
+* blender-addon: resources extraction
 
-engine: models rendering
+* engine: models rendering
